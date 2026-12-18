@@ -1,0 +1,100 @@
+{
+  "audit": {
+    "records": 21263,
+    "unique_formulas": 15542,
+    "records_with_repeated_formula": 7982,
+    "element_sets": 3365,
+    "records_sharing_identical_features": 8511,
+    "median_tc_spread_same_formula_k": 2.5,
+    "share_repeated_formulas_spread_over_10k_pct": 24.1
+  },
+  "families": [
+    {
+      "family": "MgB2-type",
+      "records": 336,
+      "mean_tc": 30.6,
+      "median_tc": 34.4,
+      "max_tc": 41.4
+    },
+    {
+      "family": "cuprate",
+      "records": 10532,
+      "mean_tc": 59.9,
+      "median_tc": 63.1,
+      "max_tc": 143.0
+    },
+    {
+      "family": "iron-based",
+      "records": 1742,
+      "mean_tc": 21.5,
+      "median_tc": 19.3,
+      "max_tc": 65.0
+    },
+    {
+      "family": "other",
+      "records": 8653,
+      "mean_tc": 6.2,
+      "median_tc": 4.3,
+      "max_tc": 185.0
+    }
+  ],
+  "kpis": {
+    "rmse_shuffled_k": 9.26,
+    "rmse_formula_grouped_k": 9.51,
+    "rmse_element_set_grouped_k": 12.83,
+    "iron_based_mean_tc_k": 21.5,
+    "iron_based_mean_predicted_k": 4.7
+  },
+  "schemes": [
+    {
+      "scheme": "Shuffled records",
+      "rmse_k": 9.26,
+      "r2": 0.927,
+      "rmse_repeated_formulas_k": 9.04,
+      "rmse_single_formulas_k": 9.39
+    },
+    {
+      "scheme": "Grouped by formula",
+      "rmse_k": 9.51,
+      "r2": 0.923,
+      "rmse_repeated_formulas_k": 9.94,
+      "rmse_single_formulas_k": 9.24
+    },
+    {
+      "scheme": "Grouped by element set",
+      "rmse_k": 12.83,
+      "r2": 0.86,
+      "rmse_repeated_formulas_k": 11.94,
+      "rmse_single_formulas_k": 13.33
+    }
+  ],
+  "family_holdout": [
+    {
+      "family": "cuprate",
+      "records": 10532,
+      "mean_tc_k": 59.9,
+      "mean_predicted_k": 21.6,
+      "rmse_k": 47.5,
+      "share_above_30k_pct": 75.9,
+      "share_predicted_above_30k_pct": 13.9
+    },
+    {
+      "family": "iron-based",
+      "records": 1742,
+      "mean_tc_k": 21.5,
+      "mean_predicted_k": 4.7,
+      "rmse_k": 20.94,
+      "share_above_30k_pct": 24.6,
+      "share_predicted_above_30k_pct": 0.0
+    },
+    {
+      "family": "MgB2-type",
+      "records": 336,
+      "mean_tc_k": 30.6,
+      "mean_predicted_k": 5.2,
+      "rmse_k": 27.37,
+      "share_above_30k_pct": 69.3,
+      "share_predicted_above_30k_pct": 0.0
+    }
+  ]
+}
